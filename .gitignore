@@ -41,6 +41,6 @@ npm-debug.log*
 .tmp-*/
 
 # 內部協作文件（本機保留，不進倉庫）
-提示詞總表.md
+*提示*.md
 docs/工程日志.md
 docs/交接接收確認_*.md

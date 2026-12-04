@@ -162,7 +162,7 @@ Group Project/
 │   ├── 網頁策劃.md            頁面規劃與資訊架構
 │   ├── contrast.py           WCAG 對比度自動求解器
 │   ├── logo-obsidian-v3-stacked.svg
-│   └── screenshots/          各階段驗收截圖
+│   └── 主题与样式来源.md       主題色與樣式來源對照
 │
 ├── CIS222_CIS282_Group_Project_计划书.md
 ├── 康陶集团官网_视觉与交互复刻设计参数报告.md
